@@ -1,0 +1,3 @@
+baeb5cc0917deb5fcc185a35cf58553c74c378be16a9d625b00ccaf7c4c70ff2  CBOR-XS-1.6-Include-ecb.h-from-system.patch
+250da88aa4eeb4c2a7a0633178e67ecd4aa490596537d72187d2fb42f01a40d6  CBOR-XS-1.84-Cast-char-and-U8-where-needed.patch
+a1eb00e4cb81c10beb1c1c992b6a3a8b8e12f238bd67fc16306f4ab8d19fb94c  CBOR-XS-1.87.tar.gz

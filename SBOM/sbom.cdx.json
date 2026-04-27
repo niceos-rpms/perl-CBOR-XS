@@ -1,0 +1,174 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/CBOR-XS"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later AND (BSD-2-Clause OR GPL-2.0-or-later)"
+          }
+        }
+      ],
+      "name": "perl-CBOR-XS",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-CBOR-XS"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.87-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "a290fb1d796f7c65ef56346d8078326a2fb8ac89fd8836640eb9acd52fabe287"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "0d0e35c360efbcd4c2014ddb8f7c105d95e28c5295a84a1924c0c26689c3b437"
+        }
+      ],
+      "purl": "pkg:rpm/perl-CBOR-XS@1.87-1",
+      "type": "library",
+      "version": "1.87-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "eac15e730aaf612edd9edf71e6aa954653611bae5a1043b960aff5a9b1e571ff"
+        }
+      ],
+      "name": "CBOR-XS-1.87.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/M/ML/MLEHMANN/CBOR-XS-1.87.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "CBOR-XS-1.87.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "40a14666fb2ec1d9837dc45a8d2ca7d61fca88ea9f1e8cf88e68651d34bb750a"
+        }
+      ],
+      "name": "CBOR-XS-1.6-Include-ecb.h-from-system.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/perl-CBOR-XS/raw/rawhide/f/CBOR-XS-1.6-Include-ecb.h-from-system.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "CBOR-XS-1.6-Include-ecb.h-from-system.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1fc82960c741c14ae0cb9b123ae8273b64a98866785738684c715504f6740325"
+        }
+      ],
+      "name": "CBOR-XS-1.84-Cast-char-and-U8-where-needed.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/perl-CBOR-XS/raw/rawhide/f/CBOR-XS-1.84-Cast-char-and-U8-where-needed.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "CBOR-XS-1.84-Cast-char-and-U8-where-needed.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/CBOR-XS"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later AND (BSD-2-Clause OR GPL-2.0-or-later)"
+          }
+        }
+      ],
+      "name": "perl-CBOR-XS",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-CBOR-XS"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.87-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "a290fb1d796f7c65ef56346d8078326a2fb8ac89fd8836640eb9acd52fabe287"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "0d0e35c360efbcd4c2014ddb8f7c105d95e28c5295a84a1924c0c26689c3b437"
+        }
+      ],
+      "purl": "pkg:rpm/perl-CBOR-XS@1.87-1",
+      "type": "library",
+      "version": "1.87-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

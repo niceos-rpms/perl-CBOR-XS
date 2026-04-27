@@ -1,0 +1,66 @@
+{
+  "counts": {
+    "patches": 2,
+    "sources": 1,
+    "total": 3
+  },
+  "items": [
+    {
+      "dst_name": "CBOR-XS-1.87.tar.gz",
+      "gost12": "a1eb00e4cb81c10beb1c1c992b6a3a8b8e12f238bd67fc16306f4ab8d19fb94c",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "CBOR-XS-1.87.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/M/ML/MLEHMANN/CBOR-XS-1.87.tar.gz",
+      "sha256": "eac15e730aaf612edd9edf71e6aa954653611bae5a1043b960aff5a9b1e571ff",
+      "size": 80713,
+      "token": "https://cpan.metacpan.org/authors/id/M/ML/MLEHMANN/CBOR-XS-1.87.tar.gz",
+      "wanted": "CBOR-XS-1.87.tar.gz"
+    },
+    {
+      "dst_name": "CBOR-XS-1.6-Include-ecb.h-from-system.patch",
+      "gost12": "baeb5cc0917deb5fcc185a35cf58553c74c378be16a9d625b00ccaf7c4c70ff2",
+      "index": 0,
+      "kind": "Patch",
+      "pool_path": "CBOR-XS-1.6-Include-ecb.h-from-system.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/perl-CBOR-XS/raw/rawhide/f/CBOR-XS-1.6-Include-ecb.h-from-system.patch",
+      "sha256": "40a14666fb2ec1d9837dc45a8d2ca7d61fca88ea9f1e8cf88e68651d34bb750a",
+      "size": 673,
+      "token": "https://src.fedoraproject.org/rpms/perl-CBOR-XS/raw/rawhide/f/CBOR-XS-1.6-Include-ecb.h-from-system.patch",
+      "wanted": "CBOR-XS-1.6-Include-ecb.h-from-system.patch"
+    },
+    {
+      "dst_name": "CBOR-XS-1.84-Cast-char-and-U8-where-needed.patch",
+      "gost12": "250da88aa4eeb4c2a7a0633178e67ecd4aa490596537d72187d2fb42f01a40d6",
+      "index": 1,
+      "kind": "Patch",
+      "pool_path": "CBOR-XS-1.84-Cast-char-and-U8-where-needed.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/perl-CBOR-XS/raw/rawhide/f/CBOR-XS-1.84-Cast-char-and-U8-where-needed.patch",
+      "sha256": "1fc82960c741c14ae0cb9b123ae8273b64a98866785738684c715504f6740325",
+      "size": 2177,
+      "token": "https://src.fedoraproject.org/rpms/perl-CBOR-XS/raw/rawhide/f/CBOR-XS-1.84-Cast-char-and-U8-where-needed.patch",
+      "wanted": "CBOR-XS-1.84-Cast-char-and-U8-where-needed.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-CBOR-XS",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.87-1",
+    "name": "perl-CBOR-XS",
+    "release": "1",
+    "version": "1.87"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-CBOR-XS.spec",
+    "gost12": "8ab739858c76fcd324c961f9ade4d54dc364cbd70705358f87f653349cbcaa7a",
+    "preprocessed_sha256": "0a29869bda84b8bc4d083833285bf1a08f2af4f949c5d26c11077167bd7244e8",
+    "sha256": "a290fb1d796f7c65ef56346d8078326a2fb8ac89fd8836640eb9acd52fabe287"
+  }
+}

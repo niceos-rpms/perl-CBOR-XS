@@ -1,0 +1,147 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-cbor-xs:perl-cbor-xs:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "libecb-static",
+      "perl",
+      "perl(Canary::Stability)",
+      "perl(Data::Dumper)",
+      "perl(Exporter)",
+      "perl(ExtUtils::MakeMaker) >= 6.76",
+      "perl(Math::BigFloat)",
+      "perl(Math::BigInt)",
+      "perl(Math::BigInt::FastCalc)",
+      "perl(Math::BigRat)",
+      "perl(Scalar::Util)",
+      "perl(Test::Harness)",
+      "perl(Time::Piece)",
+      "perl(Types::Serialiser)",
+      "perl(URI)",
+      "perl(XSLoader)",
+      "perl(common::sense)",
+      "perl-devel"
+    ],
+    "Requires": [
+      "perl(Math::BigFloat)",
+      "perl(Math::BigInt)",
+      "perl(Math::BigInt::FastCalc)",
+      "perl(Math::BigRat)",
+      "perl(Test::Harness)",
+      "perl(Time::Piece)",
+      "perl(URI)",
+      "perl-CBOR-XS = 1.87-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-CBOR-XS@1.87-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "0d0e35c360efbcd4c2014ddb8f7c105d95e28c5295a84a1924c0c26689c3b437",
+  "metadata_format": 2,
+  "package_dir": "perl-CBOR-XS",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-CBOR-XS.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "CBOR-XS-1.87.tar.gz",
+        "gost12": "a1eb00e4cb81c10beb1c1c992b6a3a8b8e12f238bd67fc16306f4ab8d19fb94c",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "CBOR-XS-1.87.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/M/ML/MLEHMANN/CBOR-XS-1.87.tar.gz",
+        "sha256": "eac15e730aaf612edd9edf71e6aa954653611bae5a1043b960aff5a9b1e571ff",
+        "size": 80713,
+        "token": "https://cpan.metacpan.org/authors/id/M/ML/MLEHMANN/CBOR-XS-1.87.tar.gz",
+        "wanted": "CBOR-XS-1.87.tar.gz"
+      },
+      {
+        "dst_name": "CBOR-XS-1.6-Include-ecb.h-from-system.patch",
+        "gost12": "baeb5cc0917deb5fcc185a35cf58553c74c378be16a9d625b00ccaf7c4c70ff2",
+        "index": 0,
+        "kind": "Patch",
+        "pool_path": "CBOR-XS-1.6-Include-ecb.h-from-system.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/perl-CBOR-XS/raw/rawhide/f/CBOR-XS-1.6-Include-ecb.h-from-system.patch",
+        "sha256": "40a14666fb2ec1d9837dc45a8d2ca7d61fca88ea9f1e8cf88e68651d34bb750a",
+        "size": 673,
+        "token": "https://src.fedoraproject.org/rpms/perl-CBOR-XS/raw/rawhide/f/CBOR-XS-1.6-Include-ecb.h-from-system.patch",
+        "wanted": "CBOR-XS-1.6-Include-ecb.h-from-system.patch"
+      },
+      {
+        "dst_name": "CBOR-XS-1.84-Cast-char-and-U8-where-needed.patch",
+        "gost12": "250da88aa4eeb4c2a7a0633178e67ecd4aa490596537d72187d2fb42f01a40d6",
+        "index": 1,
+        "kind": "Patch",
+        "pool_path": "CBOR-XS-1.84-Cast-char-and-U8-where-needed.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/perl-CBOR-XS/raw/rawhide/f/CBOR-XS-1.84-Cast-char-and-U8-where-needed.patch",
+        "sha256": "1fc82960c741c14ae0cb9b123ae8273b64a98866785738684c715504f6740325",
+        "size": 2177,
+        "token": "https://src.fedoraproject.org/rpms/perl-CBOR-XS/raw/rawhide/f/CBOR-XS-1.84-Cast-char-and-U8-where-needed.patch",
+        "wanted": "CBOR-XS-1.84-Cast-char-and-U8-where-needed.patch"
+      }
+    ],
+    "patches_total": 2,
+    "sources_total": 1,
+    "total": 3
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.87-1",
+    "gost12": "8ab739858c76fcd324c961f9ade4d54dc364cbd70705358f87f653349cbcaa7a",
+    "license": "GPL-1.0-or-later AND (BSD-2-Clause OR GPL-2.0-or-later)",
+    "name_tag": "perl-CBOR-XS",
+    "preprocessed_sha256": "0a29869bda84b8bc4d083833285bf1a08f2af4f949c5d26c11077167bd7244e8",
+    "release": "1",
+    "sha256": "a290fb1d796f7c65ef56346d8078326a2fb8ac89fd8836640eb9acd52fabe287",
+    "summary": "CBOR serialization for Perl (XS)",
+    "url": "https://metacpan.org/release/CBOR-XS",
+    "version": "1.87"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org",
+      "src.fedoraproject.org"
+    ]
+  }
+}
